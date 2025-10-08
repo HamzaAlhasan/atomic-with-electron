@@ -25,7 +25,7 @@
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "electron": "electron .",
-    "electron-dev": "ELECTRON_IS_DEV=true electron .",
+    "electron-dev": "set ELECTRON_IS_DEV=true && electron .",
     "electron-pack": "electron-builder",
     "preelectron-pack": "npm run build"
   },
